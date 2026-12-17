@@ -324,6 +324,7 @@ html[data-theme=light] .tile:not(.light){background:#1b1311}
 .tile svg{height:50px;width:auto;display:block}
 .tile.img img{height:50px;width:50px;border-radius:12px;display:block}
 .tile.light{background:#f1ece4}.tile.light span{color:#111;font-weight:700;font-size:20px;letter-spacing:-.02em}
+.tile.simkl svg path{fill:#fff}
 .tile.sm svg{height:44px}.tile.wide svg{height:34px}
 .foot{display:grid;gap:10px}
 .foot .fl{display:flex;align-items:center;gap:10px;color:var(--txt);font-weight:600}
