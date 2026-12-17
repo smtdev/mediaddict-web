@@ -21,7 +21,7 @@ export const ui = {
     attrData: 'Datos de títulos y de cuentas proporcionados por',
     and: ' y ',
     attrNotAffiliated:
-      'Mediaddict es una app independiente y no está afiliada, respaldada ni patrocinada por Trakt, Simkl, TMDB, TheTVDB, Wikidata, KLIPY ni Google.',
+      'Mediaddict es una app independiente y no está afiliada, respaldada ni patrocinada por Trakt, Simkl, WeTrakr, TMDB, Wikidata, KLIPY ni Google.',
     tagline: 'Lleva el control de lo que ves',
     sub: 'Mediaddict es una app para Android para seguir tus películas, series y anime: qué has visto, por qué episodio vas y qué viene.',
     homeTitle: 'Mediaddict: lleva el control de lo que ves',
@@ -45,7 +45,7 @@ export const ui = {
     attrData: 'Title and account data provided by',
     and: ' and ',
     attrNotAffiliated:
-      'Mediaddict is an independent app and is not affiliated with, endorsed by or sponsored by Trakt, Simkl, TMDB, TheTVDB, Wikidata, KLIPY or Google.',
+      'Mediaddict is an independent app and is not affiliated with, endorsed by or sponsored by Trakt, Simkl, WeTrakr, TMDB, Wikidata, KLIPY or Google.',
     tagline: 'Keep track of what you watch',
     sub: 'Mediaddict is an Android app to follow your movies, TV shows and anime: what you have watched, which episode you are on and what is coming next.',
     homeTitle: 'Mediaddict: keep track of what you watch',

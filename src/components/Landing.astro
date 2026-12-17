@@ -14,7 +14,7 @@ import appIcon from '../assets/app-icon.svg?raw';
 import tmdb from '../assets/tmdb_logo.svg?raw';
 import trakt from '../assets/trakt_logo.svg?raw';
 import simkl from '../assets/ic_simkl_logo.svg?raw';
-import tvdb from '../assets/tvdb_logo_oficial.svg?raw';
+import wetrakr from '../assets/wetrakr_logo.png';
 import justwatch from '../assets/justwatch_logo.svg?raw';
 
 interface Props { lang: Lang }
@@ -29,7 +29,7 @@ const logos = [
   { href: 'https://www.themoviedb.org', name: 'TMDB', cls: 'light', svg: tmdb },
   { href: 'https://trakt.tv', name: 'Trakt', cls: '', svg: trakt },
   { href: 'https://simkl.com', name: 'Simkl', cls: 'light sm', svg: simkl },
-  { href: 'https://thetvdb.com', name: 'TheTVDB', cls: '', svg: tvdb },
+  { href: 'https://wetrakr.com', name: 'WeTrakr', cls: 'img', img: wetrakr },
   { href: 'https://www.justwatch.com', name: 'JustWatch', cls: 'wide', svg: justwatch },
 ];
 ---
@@ -135,7 +135,9 @@ const logos = [
     <section class="logos">
       <p>{c.logos}</p>
       <div class="tiles">
-        {logos.map((l) => <a class={'tile ' + l.cls} href={l.href} target="_blank" rel="noopener" aria-label={l.name} title={l.name} set:html={l.svg}></a>)}
+        {logos.map((l) => l.img
+          ? <a class={'tile ' + l.cls} href={l.href} target="_blank" rel="noopener" aria-label={l.name} title={l.name}><img src={l.img.src} width={50} height={50} alt="" loading="lazy" /></a>
+          : <a class={'tile ' + l.cls} href={l.href} target="_blank" rel="noopener" aria-label={l.name} title={l.name} set:html={l.svg}></a>)}
       </div>
     </section>
 
