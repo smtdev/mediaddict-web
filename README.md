@@ -9,7 +9,7 @@ Website: [mediaddict.app](https://mediaddict.app)
 ## What it does
 
 - **Movies, shows and anime in one place.** Your watch history, the episode you are on, ratings and notes.
-- **Trakt, Simkl or no account.** Connect your Trakt or Simkl account, or use the app with no account and keep your library on your phone.
+- **Trakt, Simkl, WeTrakr or no account.** Connect your Trakt, Simkl or WeTrakr account, or use the app with no account and keep your library on your phone.
 - **Calendar and release alerts.** See what premieres and get a notification when a new episode or movie arrives.
 - **Your library is yours.** No account of its own and no servers holding your list. Optional backups to a folder on your phone or to your own Google Drive.
 - **Free, with no ads.**
@@ -20,11 +20,11 @@ Website: [mediaddict.app](https://mediaddict.app)
   <a href="https://www.themoviedb.org"><img alt="TMDB" src=".github/readme/tmdb.svg" height="56"></a>
   <a href="https://trakt.tv"><img alt="Trakt" src=".github/readme/trakt.svg" height="56"></a>
   <a href="https://simkl.com"><img alt="Simkl" src=".github/readme/simkl.svg" height="56"></a>
-  <a href="https://thetvdb.com"><img alt="TheTVDB" src=".github/readme/thetvdb.svg" height="56"></a>
+  <a href="https://wetrakr.com"><img alt="WeTrakr" src=".github/readme/wetrakr.png" height="56"></a>
   <a href="https://www.justwatch.com"><img alt="JustWatch" src=".github/readme/justwatch.svg" height="56"></a>
 </p>
 
-Movie, show and anime data from TMDB, Trakt, Simkl and TheTVDB; where to watch from JustWatch. This product uses the TMDB API but is not endorsed or certified by TMDB.
+Movie, show and anime data from TMDB, Trakt, Simkl and WeTrakr; where to watch from JustWatch. This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 ## Privacy and terms
 

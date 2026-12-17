@@ -13,7 +13,7 @@ const es = lang === 'es';
   {es ? (
     <article class="legal">
       <h1>Política de privacidad</h1>
-      <p class="updated">Última actualización: 11 de noviembre de 2026</p>
+      <p class="updated">Última actualización: 17 de diciembre de 2026</p>
 
       <p>Mediaddict es una app para Android para llevar el control de las películas, series y anime que ves. Esta política explica qué datos maneja la app, adónde van, para qué se usan y qué control tienes sobre ellos. Aplica a la app Mediaddict y a este sitio web, mediaddict.app. Está escrita para que se entienda: si algo no queda claro, escríbenos.</p>
 
@@ -25,13 +25,13 @@ const es = lang === 'es';
         <li>Mediaddict <strong>no tiene servidores propios</strong> donde guardar tu biblioteca: no recibimos ni almacenamos tu lista ni tus cuentas. Tu biblioteca vive en tu teléfono.</li>
         <li>La app <strong>no incluye publicidad</strong> y no vendemos ni cedemos tus datos a nadie.</li>
         <li>La app sí envía a Google, a través de Firebase, <strong>informes de fallos y estadísticas de uso</strong>. Tienen dos interruptores en Ajustes y están activados por defecto, pero no se recoge ni se envía nada hasta que ves el aviso inicial. Hay una sección entera sobre ello más abajo.</li>
-        <li>La app se conecta directamente desde tu teléfono a servicios de terceros (TMDB, Trakt, Simkl…) para funcionar. Cada uno ve tu dirección IP, como cualquier servidor al que te conectas.</li>
+        <li>La app se conecta directamente desde tu teléfono a servicios de terceros (TMDB, Trakt, Simkl, WeTrakr…) para funcionar. Cada uno ve tu dirección IP, como cualquier servidor al que te conectas.</li>
         <li>Puedes usarla sin ninguna cuenta.</li>
         <li>El premium (suscripción o pago único) y las invitaciones los cobra <strong>Google Play</strong>: nunca vemos tus datos de pago.</li>
       </ul>
 
       <h2 id="telefono">Datos que se guardan en tu teléfono</h2>
-      <p>La app guarda en tu dispositivo: tu biblioteca (títulos, lo que has visto, valoraciones, notas, listas), tus ajustes y datos de caché para funcionar sin conexión. Si conectas una cuenta de Trakt o de Simkl, los tokens de acceso se guardan <strong>cifrados</strong> en el teléfono; la app no guarda tu contraseña, porque el inicio de sesión se hace en la web del propio servicio.</p>
+      <p>La app guarda en tu dispositivo: tu biblioteca (títulos, lo que has visto, valoraciones, notas, listas), tus ajustes y datos de caché para funcionar sin conexión. Si conectas una cuenta de Trakt, de Simkl o de WeTrakr, los tokens de acceso se guardan <strong>cifrados</strong> en el teléfono; la app no guarda tu contraseña, porque el inicio de sesión se hace en la web del propio servicio.</p>
       <p>Estos datos no salen del teléfono salvo lo descrito en los apartados siguientes. La app excluye sus datos de la copia de seguridad automática de Android y de la transferencia entre dispositivos (<code>allowBackup</code> desactivado), de modo que no acaban en tu copia de Google salvo que tú actives expresamente la copia de Mediaddict en Drive.</p>
 
       <h2 id="permisos">Permisos de Android</h2>
@@ -46,15 +46,15 @@ const es = lang === 'es';
       <p>Para funcionar, la app se conecta <strong>directamente desde tu teléfono</strong> a estos servicios. Cada uno recibe lo mínimo necesario y, como en cualquier conexión a internet, ve tu dirección IP. Cada uno se rige por su propia política de privacidad, que conviene que leas.</p>
       <ul>
         <li><strong>Trakt</strong> (<a href="https://trakt.tv" rel="noopener">trakt.tv</a>) y <strong>Simkl</strong> (<a href="https://simkl.com" rel="noopener">simkl.com</a>): solo si decides conectar tu cuenta. Con tu autorización, la app lee y escribe tu historial, listas, valoraciones y notas en esa cuenta. El inicio de sesión se hace en su web, no en la app. Puedes usar la app sin ninguna cuenta. Simkl aplica un límite diario de peticiones a tu cuenta, compartido con todas las apps que conectes.</li>
+        <li><strong>WeTrakr</strong> (<a href="https://wetrakr.com" rel="noopener">wetrakr.com</a>; <a href="https://wetrakr.com/privacy/" rel="noopener">su política de privacidad</a>): solo si decides conectar tu cuenta. Con tu autorización, la app lee y escribe en esa cuenta tu historial, valoraciones, favoritas, listas, notas y la colección que guardes allí. Mientras está conectada, la app también usa tu cuenta para consultar en WeTrakr el catálogo, el calendario, las listas y los perfiles públicos, y le envía lo que escribas en el buscador. Si usas sus funciones sociales, también envía tus comentarios y respuestas, los «me gusta», tus emociones y tu personaje favorito, los comentarios que ocultas, a quién sigues o bloqueas, las solicitudes de seguimiento que aceptas o rechazas, las listas que sigues o que te gustan y los colaboradores de tus listas; los comentarios, las listas públicas y tu perfil pueden ser visibles para otros usuarios de WeTrakr. El inicio de sesión se hace en su web, no en la app. Puedes usar la app sin ninguna cuenta; si usas la biblioteca de WeTrakr sin conectar tu cuenta, la app no le pide nada a WeTrakr: la información de los títulos sale de TMDB y tu biblioteca se queda en el teléfono. WeTrakr aplica un límite diario de peticiones a tu cuenta. Cada petición lleva el idioma de contenido que elijas en la app.</li>
         <li><strong>TMDB</strong> (<a href="https://www.themoviedb.org/privacy-policy" rel="noopener">themoviedb.org</a>): fichas de títulos, reparto, imágenes, plataformas donde ver y descubrimiento de contenido. Se le piden datos de títulos concretos y el idioma de contenido que elijas.</li>
         <li><strong>wsrv.nl</strong> (<a href="https://wsrv.nl" rel="noopener">wsrv.nl</a>; <a href="https://github.com/weserv/images/blob/5.x/Privacy-Policy.md" rel="noopener">su política de privacidad</a>): servicio gratuito de imágenes que Simkl recomienda para sus pósters, fondos y fotogramas. Cuando la app muestra una imagen que viene de Simkl, la pide a través de wsrv.nl, que recibe la dirección de esa imagen y tu dirección IP, como cualquier servidor. Según su política, guarda registros de conexión, incluida la IP, durante 7 días. No se le envía tu lista ni los datos de tus cuentas.</li>
         <li><strong>JustWatch</strong> (<a href="https://www.justwatch.com" rel="noopener">justwatch.com</a>): los datos de «Dónde ver» llegan a través de TMDB, que los obtiene de JustWatch. La app no se conecta a JustWatch por su cuenta, salvo para abrir su enlace si lo tocas.</li>
-        <li><strong>TheTVDB</strong> (<a href="https://thetvdb.com/privacy-policy" rel="noopener">thetvdb.com</a>): información de episodios, usada para casar tus episodios vistos al pasar tu biblioteca entre servicios.</li>
-        <li><strong>Wikidata</strong> (<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener">wikidata.org</a>): premios y nominaciones de los títulos, y datos auxiliares de algunas series.</li>
+                <li><strong>Wikidata</strong> (<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener">wikidata.org</a>): premios y nominaciones de los títulos, y datos auxiliares de algunas series.</li>
         <li><strong>KLIPY</strong> (<a href="https://klipy.com" rel="noopener">klipy.com</a>; <a href="https://klipy.com/support/privacy-policy" rel="noopener">su política de privacidad</a>): GIF cuando escribes un comentario en Trakt, en búsqueda o en tendencia. Se envía lo que buscas, tu dirección IP y un identificador aleatorio de la instalación, que no está ligado a tu identidad. Según su política, KLIPY puede guardar el historial de búsquedas y de contenido visto asociado a la IP y usarlo, entre otras cosas, para estadísticas y publicidad; no sabemos qué hace con el identificador de la instalación. No se le envía tu lista ni los datos de tus cuentas, y los GIF se cargan directamente desde sus servidores.</li>
         <li><strong>Google</strong>: Google Drive, solo si activas la copia de seguridad en Drive (ver más abajo); Firebase, para los informes de fallos y estadísticas de uso (ver más abajo); y Google Play, para las compras opcionales (ver más abajo).</li>
       </ul>
-      <p>A estos servicios (excepto Trakt, Simkl y Google, que usan tu cuenta cuando tú la conectas) se les pide información sobre títulos concretos; no se les envía tu nombre, tu correo ni tu biblioteca.</p>
+      <p>A estos servicios (excepto Trakt, Simkl, WeTrakr y Google, que usan tu cuenta cuando tú la conectas) se les pide información sobre títulos concretos; no se les envía tu nombre, tu correo ni tu biblioteca.</p>
 
       <h2 id="copia">Copia de seguridad (opcional)</h2>
       <p>Puedes crear copias de seguridad de tu biblioteca y ajustes en una carpeta de tu teléfono que elijas y, si lo activas, en tu <strong>Google Drive</strong>.</p>
@@ -98,7 +98,7 @@ const es = lang === 'es';
 
       <h2 id="uso">Para qué usamos los datos y con qué base legal</h2>
       <ul>
-        <li><strong>Hacer funcionar la app</strong> (tu biblioteca, tu cuenta de Trakt o Simkl, la copia de seguridad, los avisos, las compras que hagas): ocurre en tu teléfono o con los servicios que tú conectas, a petición tuya. La base es que lo pides al usar la app.</li>
+        <li><strong>Hacer funcionar la app</strong> (tu biblioteca, tu cuenta de Trakt, Simkl o WeTrakr, la copia de seguridad, los avisos, las compras que hagas): ocurre en tu teléfono o con los servicios que tú conectas, a petición tuya. La base es que lo pides al usar la app.</li>
         <li><strong>Informes de fallos y estadísticas de uso:</strong> para detectar y arreglar errores, y saber qué funciones se usan, con el fin de mantener y mejorar la app. La base es nuestro interés legítimo en ello (art. 6.1.f del RGPD), con aviso previo y la posibilidad de oponerte en cualquier momento apagando los interruptores en Ajustes. Para ser claros: una vez que has visto el aviso inicial están activados sin pedirte antes tu consentimiento, y por eso te avisamos y puedes apagarlos cuando quieras. Antes de ver ese aviso no se recoge ni se envía nada.</li>
         <li><strong>Atender tus mensajes:</strong> si nos escribes, usamos tu correo y tu mensaje solo para responderte.</li>
       </ul>
@@ -107,24 +107,24 @@ const es = lang === 'es';
       <h2 id="conservacion">Cuánto tiempo conservamos los datos</h2>
       <ul>
         <li><strong>Datos del teléfono:</strong> mientras no los borres, desinstales la app o borres sus datos en Android.</li>
-        <li><strong>Cuentas de Trakt, Simkl y Google:</strong> las gestionan ellos; conservan lo que tú tengas allí hasta que lo borres tú.</li>
+        <li><strong>Cuentas de Trakt, Simkl, WeTrakr y Google:</strong> las gestionan ellos; conservan lo que tú tengas allí hasta que lo borres tú.</li>
         <li><strong>Compras:</strong> el historial de pedidos lo guarda Google Play en tu cuenta de Google, según su política. En el teléfono, el estado de tus compras queda hasta que desinstales la app o borres sus datos.</li>
         <li><strong>Informes de fallos y estadísticas de uso:</strong> los conserva Firebase durante los plazos que fija Google para esos servicios. Los ajustaremos al mínimo razonable y los reflejaremos en esta política.</li>
         <li><strong>Correos que nos envíes:</strong> el tiempo necesario para atenderte.</li>
       </ul>
 
       <h2 id="transferencias">Transferencias internacionales</h2>
-      <p>Algunos de los servicios con los que habla la app (por ejemplo Google, TMDB, Trakt o Simkl) tienen servidores fuera del Espacio Económico Europeo, entre ellos en Estados Unidos. Al conectarte a ellos, tu dirección IP y los datos de la petición viajan a esos países. Cada servicio indica en su política qué garantías aplica a esas transferencias (por ejemplo, decisiones de adecuación de la Comisión Europea o cláusulas contractuales tipo).</p>
+      <p>Algunos de los servicios con los que habla la app (por ejemplo Google, TMDB, Trakt, Simkl o WeTrakr) tienen servidores fuera del Espacio Económico Europeo, entre ellos en Estados Unidos. Al conectarte a ellos, tu dirección IP y los datos de la petición viajan a esos países. Cada servicio indica en su política qué garantías aplica a esas transferencias (por ejemplo, decisiones de adecuación de la Comisión Europea o cláusulas contractuales tipo).</p>
 
       <h2 id="seguridad">Seguridad</h2>
-      <p>Las conexiones de la app usan HTTPS. Los tokens de Trakt y Simkl se guardan cifrados en el teléfono, y las claves que dan acceso a servicios no se incluyen en las copias de seguridad. Aun así, ningún sistema es completamente seguro y no podemos garantizar una protección absoluta.</p>
+      <p>Las conexiones de la app usan HTTPS. Los tokens de Trakt, Simkl y WeTrakr se guardan cifrados en el teléfono, y las claves que dan acceso a servicios no se incluyen en las copias de seguridad. Aun así, ningún sistema es completamente seguro y no podemos garantizar una protección absoluta.</p>
 
       <h2 id="derechos">Tus derechos y cómo ejercerlos</h2>
       <p>Si estás en el Espacio Económico Europeo (o en otra jurisdicción con derechos equivalentes), puedes pedir el <strong>acceso</strong>, la <strong>rectificación</strong>, la <strong>supresión</strong>, la <strong>limitación</strong>, la <strong>oposición</strong> y la <strong>portabilidad</strong> de tus datos, y retirar tu consentimiento cuando se base en él.</p>
       <ul>
         <li><strong>Datos del teléfono:</strong> bórralos en los ajustes de Android o desinstala la app. La app también ofrece borrar tu biblioteca local.</li>
         <li><strong>Informes de fallos y estadísticas:</strong> apaga los interruptores en Ajustes para que dejen de enviarse. Apagarlos no borra lo ya enviado: para pedir el borrado de los datos asociados a tu identificador de instalación, escribe a <a href={`mailto:${EMAIL}`}>{EMAIL}</a> indicándolo (lo ves en Ajustes › Privacidad).</li>
-        <li><strong>Cuentas:</strong> cierra sesión en la app; puedes revocar el acceso de Mediaddict desde la configuración de tu cuenta de Trakt o Simkl y borrar allí tus datos.</li>
+        <li><strong>Cuentas:</strong> cierra sesión en la app; puedes revocar el acceso de Mediaddict desde la configuración de tu cuenta de Trakt, Simkl o WeTrakr y borrar allí tus datos.</li>
         <li><strong>Google Drive:</strong> desconecta Drive en la app, revoca el acceso en tu cuenta de Google y elimina los archivos de la app como se indica arriba.</li>
         <li><strong>Cualquier otra petición:</strong> escribe a <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. Responderemos como máximo en un mes.</li>
       </ul>
@@ -148,7 +148,7 @@ const es = lang === 'es';
   ) : (
     <article class="legal">
       <h1>Privacy policy</h1>
-      <p class="updated">Last updated: November 11, 2026</p>
+      <p class="updated">Last updated: December 17, 2026</p>
 
       <p>Mediaddict is an Android app to keep track of the movies, TV shows and anime you watch. This policy explains what data the app handles, where it goes, what it is used for and what control you have over it. It applies to the Mediaddict app and to this website, mediaddict.app. It is written to be understood: if something is unclear, write to us.</p>
 
@@ -160,13 +160,13 @@ const es = lang === 'es';
         <li>Mediaddict has <strong>no servers of its own</strong> to keep your library: we do not receive or store your list or your accounts. Your library lives on your phone.</li>
         <li>The app <strong>contains no advertising</strong>, and we do not sell or share your data with anyone.</li>
         <li>The app does send Google, through Firebase, <strong>crash reports and usage statistics</strong>. They have two switches in Settings and are on by default, but nothing is collected or sent until you see the initial notice. There is a full section on this below.</li>
-        <li>The app connects directly from your phone to third-party services (TMDB, Trakt, Simkl…) to work. Each one sees your IP address, as any server you connect to does.</li>
+        <li>The app connects directly from your phone to third-party services (TMDB, Trakt, Simkl, WeTrakr…) to work. Each one sees your IP address, as any server you connect to does.</li>
         <li>You can use it with no account at all.</li>
         <li>Premium (subscription or one-time payment) and tips are charged by <strong>Google Play</strong>: we never see your payment details.</li>
       </ul>
 
       <h2 id="phone">Data stored on your phone</h2>
-      <p>The app stores on your device: your library (titles, what you have watched, ratings, notes, lists), your settings and cached data so it can work offline. If you connect a Trakt or Simkl account, the access tokens are stored <strong>encrypted</strong> on the phone; the app does not store your password, because sign-in happens on the service's own website.</p>
+      <p>The app stores on your device: your library (titles, what you have watched, ratings, notes, lists), your settings and cached data so it can work offline. If you connect a Trakt, Simkl or WeTrakr account, the access tokens are stored <strong>encrypted</strong> on the phone; the app does not store your password, because sign-in happens on the service's own website.</p>
       <p>This data does not leave the phone except as described in the following sections. The app excludes its data from Android's automatic backup and device-to-device transfer (<code>allowBackup</code> turned off), so it does not end up in your Google backup unless you expressly turn on Mediaddict's Drive backup.</p>
 
       <h2 id="permissions">Android permissions</h2>
@@ -181,15 +181,15 @@ const es = lang === 'es';
       <p>To work, the app connects <strong>directly from your phone</strong> to these services. Each receives the minimum necessary and, as with any internet connection, sees your IP address. Each is governed by its own privacy policy, which you should read.</p>
       <ul>
         <li><strong>Trakt</strong> (<a href="https://trakt.tv" rel="noopener">trakt.tv</a>) and <strong>Simkl</strong> (<a href="https://simkl.com" rel="noopener">simkl.com</a>): only if you choose to connect your account. With your authorization, the app reads and writes your history, lists, ratings and notes in that account. Sign-in happens on their website, not in the app. You can use the app with no account. Simkl applies a daily request limit to your account, shared with every app you connect.</li>
+        <li><strong>WeTrakr</strong> (<a href="https://wetrakr.com" rel="noopener">wetrakr.com</a>; <a href="https://wetrakr.com/privacy/" rel="noopener">its privacy policy</a>): only if you choose to connect your account. With your authorization, the app reads and writes in that account your history, ratings, favorites, lists, notes and the collection you keep there. While it is connected, the app also uses your account to look up WeTrakr's catalog, calendar, public lists and profiles, and sends it what you type in search. If you use its social features, it also sends your comments and replies, likes, your emotions and favorite character, the comments you hide, whom you follow or block, the follow requests you accept or decline, the lists you follow or like and your lists' collaborators; comments, public lists and your profile may be visible to other WeTrakr users. Sign-in happens on their website, not in the app. You can use the app with no account; if you use the WeTrakr library without connecting your account, the app asks WeTrakr nothing: title information comes from TMDB and your library stays on your phone. WeTrakr applies a daily request limit to your account. Each request carries the content language you choose in the app.</li>
         <li><strong>TMDB</strong> (<a href="https://www.themoviedb.org/privacy-policy" rel="noopener">themoviedb.org</a>): title details, cast, images, where to watch and content discovery. It is asked about specific titles and the content language you choose.</li>
         <li><strong>wsrv.nl</strong> (<a href="https://wsrv.nl" rel="noopener">wsrv.nl</a>; <a href="https://github.com/weserv/images/blob/5.x/Privacy-Policy.md" rel="noopener">its privacy policy</a>): a free image service that Simkl recommends for its posters, backdrops and episode stills. When the app shows an image that comes from Simkl, it requests it through wsrv.nl, which receives the address of that image and your IP address, as any server does. Under its policy, it keeps connection logs, including the IP address, for 7 days. Your list and your account details are not sent to it.</li>
         <li><strong>JustWatch</strong> (<a href="https://www.justwatch.com" rel="noopener">justwatch.com</a>): the "Where to watch" data arrives through TMDB, which gets it from JustWatch. The app does not connect to JustWatch on its own, except to open its link if you tap it.</li>
-        <li><strong>TheTVDB</strong> (<a href="https://thetvdb.com/privacy-policy" rel="noopener">thetvdb.com</a>): episode information, used to match your watched episodes when moving your library between services.</li>
-        <li><strong>Wikidata</strong> (<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener">wikidata.org</a>): awards and nominations for titles, and auxiliary data for some series.</li>
+                <li><strong>Wikidata</strong> (<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener">wikidata.org</a>): awards and nominations for titles, and auxiliary data for some series.</li>
         <li><strong>KLIPY</strong> (<a href="https://klipy.com" rel="noopener">klipy.com</a>; <a href="https://klipy.com/support/privacy-policy" rel="noopener">its privacy policy</a>): GIFs when you write a Trakt comment, by search or trending. What you search for, your IP address and a random per-installation identifier, not tied to your identity, are sent. Under its policy, KLIPY may keep the history of searches and of content viewed tied to the IP and use it, among other things, for statistics and advertising; we do not know what it does with the installation identifier. Your list and your account data are not sent to it, and GIFs load directly from its servers.</li>
         <li><strong>Google</strong>: Google Drive, only if you turn on Drive backup (see below); Firebase, for crash reports and usage statistics (see below); and Google Play, for optional purchases (see below).</li>
       </ul>
-      <p>These services (other than Trakt, Simkl and Google, which use your account when you connect it) are asked about specific titles; your name, email or library are not sent to them.</p>
+      <p>These services (other than Trakt, Simkl, WeTrakr and Google, which use your account when you connect it) are asked about specific titles; your name, email or library are not sent to them.</p>
 
       <h2 id="backup">Backup (optional)</h2>
       <p>You can back up your library and settings to a folder on your phone that you choose and, if you turn it on, to your <strong>Google Drive</strong>.</p>
@@ -233,7 +233,7 @@ const es = lang === 'es';
 
       <h2 id="use">What we use the data for and on what legal basis</h2>
       <ul>
-        <li><strong>Making the app work</strong> (your library, your Trakt or Simkl account, backup, alerts, the purchases you make): it happens on your phone or with the services you connect, at your request. The basis is that you ask for it by using the app.</li>
+        <li><strong>Making the app work</strong> (your library, your Trakt, Simkl or WeTrakr account, backup, alerts, the purchases you make): it happens on your phone or with the services you connect, at your request. The basis is that you ask for it by using the app.</li>
         <li><strong>Crash reports and usage statistics:</strong> to detect and fix errors, and to know which features are used, in order to maintain and improve the app. The basis is our legitimate interest in doing so (Art. 6(1)(f) GDPR), with prior notice and the ability to object at any time by turning the switches off in Settings. To be clear: once you have seen the initial notice they are on without asking for your consent beforehand, which is why we tell you and you can turn them off whenever you like. Nothing is collected or sent before you see that notice.</li>
         <li><strong>Answering your messages:</strong> if you write to us, we use your email and your message only to reply.</li>
       </ul>
@@ -242,24 +242,24 @@ const es = lang === 'es';
       <h2 id="retention">How long we keep data</h2>
       <ul>
         <li><strong>Data on the phone:</strong> until you delete it, uninstall the app or clear its data in Android.</li>
-        <li><strong>Trakt, Simkl and Google accounts:</strong> they run them; they keep what you have there until you delete it.</li>
+        <li><strong>Trakt, Simkl, WeTrakr and Google accounts:</strong> they run them; they keep what you have there until you delete it.</li>
         <li><strong>Purchases:</strong> Google Play keeps the order history in your Google account, under its own policy. On the phone, the state of your purchases stays until you uninstall the app or clear its data.</li>
         <li><strong>Crash reports and usage statistics:</strong> kept by Firebase for the periods Google sets for those services. We will set them to the reasonable minimum and reflect them in this policy.</li>
         <li><strong>Emails you send us:</strong> for as long as needed to help you.</li>
       </ul>
 
       <h2 id="transfers">International transfers</h2>
-      <p>Some of the services the app talks to (for example Google, TMDB, Trakt or Simkl) have servers outside the European Economic Area, including in the United States. When you connect to them, your IP address and the request data travel to those countries. Each service states in its own policy what safeguards it applies to those transfers (for example, European Commission adequacy decisions or standard contractual clauses).</p>
+      <p>Some of the services the app talks to (for example Google, TMDB, Trakt, Simkl or WeTrakr) have servers outside the European Economic Area, including in the United States. When you connect to them, your IP address and the request data travel to those countries. Each service states in its own policy what safeguards it applies to those transfers (for example, European Commission adequacy decisions or standard contractual clauses).</p>
 
       <h2 id="security">Security</h2>
-      <p>The app's connections use HTTPS. Trakt and Simkl tokens are stored encrypted on the phone, and keys that give access to services are not included in backups. Even so, no system is completely secure and we cannot guarantee absolute protection.</p>
+      <p>The app's connections use HTTPS. Trakt, Simkl and WeTrakr tokens are stored encrypted on the phone, and keys that give access to services are not included in backups. Even so, no system is completely secure and we cannot guarantee absolute protection.</p>
 
       <h2 id="rights">Your rights and how to exercise them</h2>
       <p>If you are in the European Economic Area (or another jurisdiction with equivalent rights), you can request <strong>access</strong>, <strong>rectification</strong>, <strong>erasure</strong>, <strong>restriction</strong>, <strong>objection</strong> and <strong>portability</strong> of your data, and withdraw your consent where it is based on consent.</p>
       <ul>
         <li><strong>Data on your phone:</strong> delete it in Android settings or uninstall the app. The app also offers to delete your local library.</li>
         <li><strong>Crash reports and statistics:</strong> turn the switches off in Settings so they stop being sent. Turning them off does not delete what was already sent: to ask for deletion of the data tied to your installation identifier, write to <a href={`mailto:${EMAIL}`}>{EMAIL}</a> stating it (you can see it in Settings › Privacy).</li>
-        <li><strong>Accounts:</strong> sign out in the app; you can revoke Mediaddict's access from your Trakt or Simkl account settings and delete your data there.</li>
+        <li><strong>Accounts:</strong> sign out in the app; you can revoke Mediaddict's access from your Trakt, Simkl or WeTrakr account settings and delete your data there.</li>
         <li><strong>Google Drive:</strong> disconnect Drive in the app, revoke access in your Google account and delete the app's files as described above.</li>
         <li><strong>Any other request:</strong> write to <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. We will reply within one month at most.</li>
       </ul>
